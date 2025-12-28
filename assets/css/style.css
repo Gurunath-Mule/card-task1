@@ -1,0 +1,20 @@
+
+
+/* body{ */
+	/* background-color:red; */
+	
+/* } */
+
+.headingcss{
+	height:30px;
+	overflow:hidden;
+	white-space:nowrap;
+	text-overflow:ellipsis;
+	
+	
+}
+.card-header img{
+  height: 200px;
+  width:200px;
+
+}
